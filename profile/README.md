@@ -4,7 +4,7 @@
 
 <p>
   <b>Zero to a running platform, in one command.</b><br />
-  rackctl takes an empty AWS account to a reconciling
+  rackctl takes an AWS account to a reconciling
   <a href="https://github.com/nanohype">nanohype</a> platform — cloud, cluster, GitOps,
   controllers — then hands off to the portal for day-2 operations. It automates the manual
   runbook and kills the footguns.
@@ -37,7 +37,7 @@ curl -fsSL rackctl.sh/install | sh
 
   <tr><td colspan="2"><sub><b>THE SITE &amp; INFRA</b></sub></td></tr>
   <tr>
-    <td valign="top"><a href="https://github.com/rackctl/web"><b>web</b></a></td>
+    <td valign="top"><b>web</b></td>
     <td><a href="https://rackctl.sh">rackctl.sh</a> — the landing page. Vite · React 19 · Tailwind v4 on the shuttering design system.</td>
   </tr>
   <tr>
@@ -45,7 +45,7 @@ curl -fsSL rackctl.sh/install | sh
     <td><a href="https://docs.rackctl.sh">docs.rackctl.sh</a> — the documentation. Install, quickstart, the <code>rackctl.yaml</code> reference, the pipeline, and the footguns. Astro · Starlight on the shuttering docs theme (<code>@shuttering/starlight</code>), slate ground + steel accent.</td>
   </tr>
   <tr>
-    <td valign="top"><a href="https://github.com/rackctl/infra"><b>infra</b></a></td>
+    <td valign="top"><b>infra</b></td>
     <td>The AWS deploy — OpenTofu + Terragrunt (S3 · CloudFront · ACM · Route53) serving rackctl.sh and the installer.</td>
   </tr>
 </table>
